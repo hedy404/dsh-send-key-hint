@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Send key hint",
+    "description": "Shows a two-line shortcut reminder, “Enter to send” and “Shift+Enter for a new line”, in the message composer toolbar directly before the send button. It is visible in blank new sessions and existing conversations, follows the interface language, and hides on mobile or in very narrow composers."
+  }
+}

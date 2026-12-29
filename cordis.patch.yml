@@ -1,0 +1,3 @@
+- insert:
+    - id: send-key-hint
+      name: '@local/dsh-send-key-hint'
